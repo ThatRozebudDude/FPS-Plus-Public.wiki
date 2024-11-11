@@ -114,6 +114,11 @@ The character info has a field called `functions` which is an object containing 
     - `animation`: The name of the current animation that is playing as a string.
 - `deathCreate(character)`: This is run after the character is created but before they are added on the death screen.
 - `deathAdd(character)`: This is run after the character is added to `GameOverSubstate`.
+- `noteHit(character, note)`: This is run when a character hits a note. *Not in current pre-release.*
+    - `note`: The note object that was just hit.
+- `noteMiss(character, direction, countedMiss)`: This is run when exiting `PlayState`. *Not in current pre-release.*
+    - `direction`: The direction that the player missed in as an integer.
+    - `countedMiss`: A boolean that will be `true` if the miss was counted or `false` if it wasn't (for things like wrong taps).
 
 You can also use one of the following functions to add or remove sprites to either the Character object or directly to the current state or substate:
 
@@ -189,7 +194,7 @@ class Nene extends CharacterInfoBase
         info.iconName = "face";
         info.focusOffset.set();
 
-	addByIndices("danceLeft", offset(0, 0), "Idle", [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14], "", 24, loop(false, 0));
+		addByIndices("danceLeft", offset(0, 0), "Idle", [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14], "", 24, loop(false, 0));
         addByIndices("danceRight", offset(0, 0), "Idle", [15,16,17,18,19,20,21,22,23,24,25,26,27,28,29], "", 24, loop(false, 0));
         addByPrefix("idleLoop", offset(0, 0), "Idle", 24, loop(true, 0));
         addByIndices("sad", offset(0, 0), "Laugh", [0,1,2,3], "", 24, loop(false, 0));
