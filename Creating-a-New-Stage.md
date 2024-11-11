@@ -83,6 +83,12 @@ Additionally, you can override different functions similarly to a generic script
 - `gameOverLoop()`: This is run when the death screen starts the character's looping animation.
 - `gameOverEnd()`: This is run when you continue from the death screen.
 - `exit()`: This is run when exiting `PlayState`.
+- `noteHit(character, note)`: This is run when a character hits a note. *Not in current pre-release.*
+    - `character`: The character object that hit the note. Will either be `boyfriend` or `dad`.
+    - `note`: The note object that was just hit.
+- `noteMiss(direction, countedMiss)`: This is run when exiting `PlayState`. *Not in current pre-release.*
+    - `direction`: The direction that the player missed in as an integer.
+    - `countedMiss`: A boolean that will be `true` if the miss was counted or `false` if it wasn't (for things like wrong taps).
 
 ## Examples
 
