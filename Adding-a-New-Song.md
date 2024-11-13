@@ -18,6 +18,7 @@ You can also create a `meta.json` file that contains extra details about the son
 - `bfBeats`: An array that can contain the numbers `[0, 1, 2, or 3]` that determine what beats to play the player's idle on.
 - `compatableInsts`: An array of song names that can have their instrumental played as a song variation in Freeplay.
 - `mixName`: The name of the song variation.
+- `pauseMusic`: The path to the song that will be played on the pause screen. *Not in current pre-release.*
 
 Additionally you can add a `scripts.json` file and `cutscene.json` file to the song's data folder.
 
