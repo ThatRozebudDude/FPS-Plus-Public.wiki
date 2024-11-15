@@ -8,11 +8,14 @@ Additionally, the scripted class *are not namespaced*, meaning if you define the
 
 HScript also does not support `enum` or `abstract` types (at least not using the abstract name for them), however there is a `ScriptingUtil` class that provides shortcuts to use some of these types.
 
-- You can use `ScriptingUtil.{blendMode}` for blend modes.
 - You can use `ScriptingUtil.axis{axisType}` for FlxAxes directions.
 - You can use `ScriptingUtil.rank{rankType}` for song rankings.
-- You can use `ScriptingUtil.borderStyle{style}` for text outline styles.
-- There are also other useful functions for certain things that I found did not work or behaved strangely. I recommend taking a look through the class to see what you are able to do with it in more detail.
+
+There are also other useful functions for certain things that I found did not work or behaved strangely. I recommend taking a look through the class to see what you are able to do with it in more detail.
+
+## Blend Modes
+
+Normally you cannot use blend mode names with HScript as they are an `abstract enum`, however, in FPS Plus if you import `openfl.display.BlendMode` you can use `BlendMode.{blendMode}` to use that blend mode the same way you would normal. You must include `BlendMode` at the begining so you can just do `ADD`, you'd need to use `BlendMode.ADD`. You can also use `FlxTextBorderStyle` the same way you use blend modes, including needing the class name before the type and everything, however, this is automatically imported.
 
 ## Aliases
 
