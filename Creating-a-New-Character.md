@@ -114,9 +114,9 @@ The character info has a field called `functions` which is an object containing 
     - `animation`: The name of the current animation that is playing as a string.
 - `deathCreate(character)`: This is run after the character is created but before they are added on the death screen.
 - `deathAdd(character)`: This is run after the character is added to `GameOverSubstate`.
-- `noteHit(character, note)`: This is run when a character hits a note. *Not in current pre-release.*
+- `noteHit(character, note)`: This is run when a character hits a note.
     - `note`: The note object that was just hit.
-- `noteMiss(character, direction, countedMiss)`: This is run when exiting `PlayState`. *Not in current pre-release.*
+- `noteMiss(character, direction, countedMiss)`: This is run when exiting `PlayState`.
     - `direction`: The direction that the player missed in as an integer.
     - `countedMiss`: A boolean that will be `true` if the miss was counted or `false` if it wasn't (for things like wrong taps).
 
