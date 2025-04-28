@@ -125,6 +125,8 @@ The character info has a field called `functions` which is an object containing 
     - `beat`: The current beat number as an integer.
 - `step(character, step)`: This function is run every step.
     - `step`: The current step number as an integer.
+- `countdownBeat(character, beat)`: This function is run every beat during the countdown.
+    - `beat`: The current step number as an integer.
 - `dance(character)`: This is run after the character does their idle dance. 
 - `danceOverride(character)`: This replaces the default dance logic with custom dance logic. You can use `character.defaultDanceBehavior()` if you want to incorporate the default logic into part of the new logic. The `dance` function is still run after this.
 - `idleEnd(character)`: This is run after the `idleEnd()` function is run. Note that this *isn't* called whenever the idle finishes playing but instead when the game specifically want to play the idle animation starting at the end.
